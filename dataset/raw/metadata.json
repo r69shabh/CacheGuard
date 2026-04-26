@@ -1,0 +1,43 @@
+{
+  "n_samples": 240000,
+  "n_channels": 8,
+  "channel_names": [
+    "llc_misses",
+    "llc_refs",
+    "l1_misses",
+    "branch_misses",
+    "instructions",
+    "cycles",
+    "tlb_misses",
+    "cache_refs"
+  ],
+  "class_map": {
+    "0": [
+      "benign_gcc",
+      "benign_mcf",
+      "benign_lbm",
+      "benign_bwaves",
+      "benign_deepsjeng",
+      "benign_xalancbmk"
+    ],
+    "1": [
+      "flush_reload"
+    ],
+    "2": [
+      "prime_probe"
+    ],
+    "3": [
+      "flush_flush"
+    ],
+    "4": [
+      "spectre_v1"
+    ],
+    "5": [
+      "spectre_v2"
+    ],
+    "6": [
+      "meltdown"
+    ]
+  },
+  "seed": 42
+}

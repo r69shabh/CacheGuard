@@ -1,0 +1,20 @@
+sampling:
+  interval_ms: 10
+  window_size: 50
+  total_seconds: 60
+
+counters:
+  - LLC-load-misses
+  - LLC-loads
+  - L1-dcache-load-misses
+  - branch-misses
+  - instructions
+  - cpu-cycles
+  - dTLB-load-misses
+  - cache-references
+
+mode: simulated  # real | simulated
+
+output:
+  dir: dataset/raw
+  format: csv
